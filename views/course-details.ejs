@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Course Details</title>
+</head>
+<body>
+
+<%- include("partials/navbar") %>
+
+<h2>Course Details</h2>
+
+<h3><%= course.name %></h3>
+<p><strong>Duration:</strong> <%= course.duration %></p>
+<p><strong>Fees:</strong> ₹<%= course.fees %></p>
+
+<br>
+<a href="/courses">⬅ Back to Courses</a>
+
+<%- include("partials/footer") %>
+
+</body>
+</html>
